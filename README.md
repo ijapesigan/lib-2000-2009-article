@@ -1,7 +1,7 @@
 lib-2000-2009-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-04 04:11:26
+2026-12-06 04:34:02
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -16,6 +16,15 @@ Ivan Jacob Agaloos Pesigan
 
 <div id="refs" class="references csl-bib-body hanging-indent"
 data-entry-spacing="0" data-line-spacing="2">
+
+<div id="ref-Algina-Keselman-Penfield-2006" class="csl-entry">
+
+Algina, J., Keselman, H. J., & Penfield, R. D. (2006). Confidence
+interval coverage for Cohen’s effect size statistic. *Educational and
+Psychological Measurement*, *66*(6), 945–960.
+<https://doi.org/10.1177/0013164406288161>
+
+</div>
 
 <div id="ref-Algina-Keselman-Penfield-2007" class="csl-entry">
 
@@ -53,6 +62,14 @@ coefficient. *Educational and Psychological Measurement*, *61*(4),
 
 </div>
 
+<div id="ref-Allison-2000" class="csl-entry">
+
+Allison, P. D. (2000). Multiple imputation for missing data: A
+cautionary tale. *Sociological Methods & Research*, *28*(3), 301–309.
+<https://doi.org/10.1177/0049124100028003003>
+
+</div>
+
 <div id="ref-Almeida-2005" class="csl-entry">
 
 Almeida, D. M. (2005). Resilience and vulnerability to daily stressors
@@ -70,11 +87,30 @@ parameter is on the boundary of the parameter space. *Econometrica*,
 
 </div>
 
+<div id="ref-APAPublicationsandCommunicationsBoardWorkingGrouponJournalArticleReportingStandards-2008"
+class="csl-entry">
+
+Apa Publications and Communications Board Working Group on Journal
+Article Reporting Standards. (2008). Reporting standards for research in
+psychology: Why do we need them? What might they be? *American
+Psychologist*, *63*(9), 839–851.
+<https://doi.org/10.1037/0003-066x.63.9.839>
+
+</div>
+
 <div id="ref-Arnett-2005" class="csl-entry">
 
 Arnett, J. J. (2005). The developmental context of substance use in
 emerging adulthood. *Journal of Drug Issues*, *35*(2), 235–254.
 <https://doi.org/10.1177/002204260503500202>
+
+</div>
+
+<div id="ref-Baguley-2009" class="csl-entry">
+
+Baguley, T. (2009). Standardized or simple effect size: What should be
+reported? *British Journal of Psychology*, *100*(3), 603–617.
+<https://doi.org/10.1348/000712608x377117>
 
 </div>
 
@@ -147,6 +183,14 @@ life as it is lived. *Annual Review of Psychology*, *54*(1), 579–616.
 
 </div>
 
+<div id="ref-Boomsma-2000" class="csl-entry">
+
+Boomsma, A. (2000). Reporting analyses of covariance structures.
+*Structural Equation Modeling: A Multidisciplinary Journal*, *7*(3),
+461–483. <https://doi.org/10.1207/s15328007sem0703_6>
+
+</div>
+
 <div id="ref-Boos-2003" class="csl-entry">
 
 Boos, D. D. (2003). Introduction to the bootstrap world. *Statistical
@@ -154,10 +198,42 @@ Science*, *18*(2). <https://doi.org/10.1214/ss/1063994971>
 
 </div>
 
+<div id="ref-Braeken-Tuerlinckx-DeBoeck-2007" class="csl-entry">
+
+Braeken, J., Tuerlinckx, F., & De Boeck, P. (2007). Copula functions for
+residual dependency. *Psychometrika*, *72*(3), 393–411.
+<https://doi.org/10.1007/s11336-007-9005-4>
+
+</div>
+
+<div id="ref-Breiman-2001" class="csl-entry">
+
+Breiman, L. (2001). Random forests. *Machine Learning*, *45*(1), 5–32.
+<https://doi.org/10.1023/a:1010933404324>
+
+</div>
+
 <div id="ref-Buehlmann-2002" class="csl-entry">
 
 Bühlmann, P. (2002). Bootstraps for time series. *Statistical Science*,
 *17*(1). <https://doi.org/10.1214/ss/1023798998>
+
+</div>
+
+<div id="ref-Byrd-2007" class="csl-entry">
+
+Byrd, J. K. (2007). A call for statistical reform in EAQ. *Educational
+Administration Quarterly*, *43*(3), 381–391.
+<https://doi.org/10.1177/0013161x06297137>
+
+</div>
+
+<div id="ref-Carpenter-Goldstein-Rasbash-2003" class="csl-entry">
+
+Carpenter, J. R., Goldstein, H., & Rasbash, J. (2003). A novel bootstrap
+procedure for assessing the relationship between class size and
+achievement. *Journal of the Royal Statistical Society Series C: Applied
+Statistics*, *52*(4), 431–443. <https://doi.org/10.1111/1467-9876.00415>
 
 </div>
 
@@ -177,6 +253,24 @@ Casey, B. J., Jones, R. M., & Hare, T. A. (2008). The adolescent brain.
 
 </div>
 
+<div id="ref-Chan-2007" class="csl-entry">
+
+Chan, W. (2007). Comparing indirect effects in SEM: A sequential model
+fitting method using covariance-equivalent specifications. *Structural
+Equation Modeling: A Multidisciplinary Journal*, *14*(2), 326–346.
+<https://doi.org/10.1080/10705510709336749>
+
+</div>
+
+<div id="ref-Chan-2009" class="csl-entry">
+
+Chan, W. (2009). Bootstrap standard error and confidence intervals for
+the difference between two squared multiple correlation coefficients.
+*Educational and Psychological Measurement*, *69*(4), 566–584.
+<https://doi.org/10.1177/0013164408324466>
+
+</div>
+
 <div id="ref-Cheong-MacKinnon-Khoo-2003" class="csl-entry">
 
 Cheong, J., MacKinnon, D. P., & Khoo, S. T. (2003). Investigation of
@@ -191,6 +285,15 @@ modeling. *Structural Equation Modeling: A Multidisciplinary Journal*,
 Cheung, G. W., & Lau, R. S. (2008). Testing mediation and suppression
 effects of latent variables. *Organizational Research Methods*, *11*(2),
 296–325. <https://doi.org/10.1177/1094428107300343>
+
+</div>
+
+<div id="ref-Cheung-Chan-2009" class="csl-entry">
+
+Cheung, M. W. L., & Chan, W. (2009). A two-stage approach to
+synthesizing covariance matrices in meta-analytic structural equation
+modeling. *Structural Equation Modeling: A Multidisciplinary Journal*,
+*16*(1), 28–53. <https://doi.org/10.1080/10705510802561295>
 
 </div>
 
@@ -230,9 +333,26 @@ Modeling: A Multidisciplinary Journal*, *16*(2), 267–294.
 
 </div>
 
+<div id="ref-Cheung-Chan-2004" class="csl-entry">
+
+Cheung, M. W.-L., & Chan, W. (2004). Testing dependent correlation
+coefficients via structural equation modeling. *Organizational Research
+Methods*, *7*(2), 206–223. <https://doi.org/10.1177/1094428104264024>
+
+</div>
+
+<div id="ref-Cheung-Chan-2005b" class="csl-entry">
+
+Cheung, M. W.-L., & Chan, W. (2005a). Classifying correlation matrices
+into relatively homogeneous subgroups: A cluster analytic approach.
+*Educational and Psychological Measurement*, *65*(6), 954–979.
+<https://doi.org/10.1177/0013164404273946>
+
+</div>
+
 <div id="ref-Cheung-Chan-2005" class="csl-entry">
 
-Cheung, M. W.-L., & Chan, W. (2005). Meta-analytic structural equation
+Cheung, M. W.-L., & Chan, W. (2005b). Meta-analytic structural equation
 modeling: A two-stage approach. *Psychological Methods*, *10*(1), 40–64.
 <https://doi.org/10.1037/1082-989x.10.1.40>
 
@@ -292,6 +412,15 @@ modeling. *Journal of Abnormal Psychology*, *112*(4), 558–577.
 
 </div>
 
+<div id="ref-Collins-Schafer-Kam-2001" class="csl-entry">
+
+Collins, L. M., Schafer, J. L., & Kam, C.-M. (2001). A comparison of
+inclusive and restrictive strategies in modern missing data procedures.
+*Psychological Methods*, *6*(4), 330–351.
+<https://doi.org/10.1037/1082-989x.6.4.330>
+
+</div>
+
 <div id="ref-CribariNeto-2004" class="csl-entry">
 
 Cribari-Neto, F. (2004). Asymptotic inference under heteroskedasticity
@@ -317,6 +446,15 @@ Inference under heteroskedasticity and leveraged data,
 Methods</span>, 36, 1877–1888, 2007. *Communications in Statistics -
 Theory and Methods*, *37*(20), 3329–3330.
 <https://doi.org/10.1080/03610920802109210>
+
+</div>
+
+<div id="ref-Cumming-Finch-2001" class="csl-entry">
+
+Cumming, G., & Finch, S. (2001). A primer on the understanding, use, and
+calculation of confidence intervals that are based on central and
+noncentral distributions. *Educational and Psychological Measurement*,
+*61*(4), 532–574. <https://doi.org/10.1177/0013164401614002>
 
 </div>
 
@@ -352,11 +490,37 @@ Science*, *18*(2). <https://doi.org/10.1214/ss/1063994968>
 
 </div>
 
+<div id="ref-Enders-2001b" class="csl-entry">
+
+Enders, C. K. (2001a). A primer on maximum likelihood algorithms
+available for use with missing data. *Structural Equation Modeling: A
+Multidisciplinary Journal*, *8*(1), 128–141.
+<https://doi.org/10.1207/s15328007sem0801_7>
+
+</div>
+
+<div id="ref-Enders-2001a" class="csl-entry">
+
+Enders, C. K. (2001b). The impact of nonnormality on full information
+maximum-likelihood estimation for structural equation models with
+missing data. *Psychological Methods*, *6*(4), 352–370.
+<https://doi.org/10.1037/1082-989x.6.4.352>
+
+</div>
+
 <div id="ref-Ernst-Hutson-2003" class="csl-entry">
 
 Ernst, M. D., & Hutson, A. D. (2003). Utilizing a quantile function
 approach to obtain exact bootstrap solutions. *Statistical Science*,
 *18*(2). <https://doi.org/10.1214/ss/1063994978>
+
+</div>
+
+<div id="ref-Fairchild-MacKinnon-2009" class="csl-entry">
+
+Fairchild, A. J., & MacKinnon, D. P. (2009). A general model for testing
+mediation and moderation effects. *Prevention Science*, *10*(2), 87–99.
+<https://doi.org/10.1007/s11121-008-0109-6>
 
 </div>
 
@@ -378,6 +542,14 @@ A Multidisciplinary Journal*, *10*(4), 493–524.
 
 </div>
 
+<div id="ref-Ferron-Hess-2007" class="csl-entry">
+
+Ferron, J. M., & Hess, M. R. (2007). Estimation in SEM: A concrete
+example. *Journal of Educational and Behavioral Statistics*, *32*(1),
+110–120. <https://doi.org/10.3102/1076998606298025>
+
+</div>
+
 <div id="ref-Fleeson-2001" class="csl-entry">
 
 Fleeson, W. (2001). Toward a structure- and process-integrated view of
@@ -393,6 +565,14 @@ Flora, D. B., & Curran, P. J. (2004). An empirical evaluation of
 alternative methods of estimation for confirmatory factor analysis with
 ordinal data. *Psychological Methods*, *9*(4), 466–491.
 <https://doi.org/10.1037/1082-989x.9.4.466>
+
+</div>
+
+<div id="ref-Fox-2006" class="csl-entry">
+
+Fox, J. (2006). Teacher’s corner: Structural equation modeling with the
+sem package in R. *Structural Equation Modeling: A Multidisciplinary
+Journal*, *13*(3), 465–486. <https://doi.org/10.1207/s15328007sem1303_7>
 
 </div>
 
@@ -477,12 +657,46 @@ Statistics*, *17*(1), 95–122. <https://doi.org/10.1198/106186008x287337>
 
 </div>
 
+<div id="ref-Ghosh-Datta-Kim-etal-2006" class="csl-entry">
+
+Ghosh, M., Datta, G. S., Kim, D., & Sweeting, T. J. (2006).
+Likelihood-based inference for the ratios of regression coefficients in
+linear models. *Annals of the Institute of Statistical Mathematics*,
+*58*(3), 457–473. <https://doi.org/10.1007/s10463-005-0027-3>
+
+</div>
+
 <div id="ref-Gohm-Clore-2002" class="csl-entry">
 
 Gohm, C. L., & Clore, G. L. (2002). Four latent traits of emotional
 experience and their involvement in well-being, coping, and
 attributional style. *Cognition and Emotion*, *16*(4), 495–518.
 <https://doi.org/10.1080/02699930143000374>
+
+</div>
+
+<div id="ref-Gonzalez-Griffin-2001" class="csl-entry">
+
+Gonzalez, R., & Griffin, D. (2001). Testing parameters in structural
+equation modeling: Every "one" matters. *Psychological Methods*, *6*(3),
+258–269. <https://doi.org/10.1037/1082-989x.6.3.258>
+
+</div>
+
+<div id="ref-Goodwin-Leech-2006" class="csl-entry">
+
+Goodwin, L. D., & Leech, N. L. (2006). Understanding correlation:
+Factors that affect the size of $r$. *The Journal of Experimental
+Education*, *74*(3), 249–266.
+<https://doi.org/10.3200/jexe.74.3.249-266>
+
+</div>
+
+<div id="ref-Graham-2009" class="csl-entry">
+
+Graham, J. W. (2009). Missing data analysis: Making it work in the real
+world. *Annual Review of Psychology*, *60*(1), 549–576.
+<https://doi.org/10.1146/annurev.psych.58.110405.085530>
 
 </div>
 
@@ -528,6 +742,14 @@ integrated trait-state model. *Journal of Research in Personality*,
 
 </div>
 
+<div id="ref-Harel-Zhou-2007" class="csl-entry">
+
+Harel, O., & Zhou, X.-H. (2007). Multiple imputation: Review of theory,
+implementation and software. *Statistics in Medicine*, *26*(16),
+3057–3077. <https://doi.org/10.1002/sim.2787>
+
+</div>
+
 <div id="ref-HatemiJ-2003" class="csl-entry">
 
 Hatemi-J, A. (2003). A new method to choose optimal lag order in stable
@@ -558,6 +780,15 @@ Hayes, A. F., & Cai, L. (2007). Using heteroskedasticity-consistent
 standard error estimators in OLS regression: An introduction and
 software implementation. *Behavior Research Methods*, *39*(4), 709–722.
 <https://doi.org/10.3758/bf03192961>
+
+</div>
+
+<div id="ref-Headrick-2002" class="csl-entry">
+
+Headrick, T. C. (2002). Fast fifth-order polynomial transforms for
+generating univariate and multivariate nonnormal distributions.
+*Computational Statistics & Data Analysis*, *40*(4), 685–711.
+<https://doi.org/10.1016/s0167-9473(02)00072-5>
 
 </div>
 
@@ -643,6 +874,32 @@ Science*, *18*(2). <https://doi.org/10.1214/ss/1063994976>
 
 </div>
 
+<div id="ref-Hothorn-Hornik-Zeileis-2006" class="csl-entry">
+
+Hothorn, T., Hornik, K., & Zeileis, A. (2006). Unbiased recursive
+partitioning: A conditional inference framework. *Journal of
+Computational and Graphical Statistics*, *15*(3), 651–674.
+<https://doi.org/10.1198/106186006x133933>
+
+</div>
+
+<div id="ref-Hunter-Hamilton-2002" class="csl-entry">
+
+Hunter, J. E., & Hamilton, M. A. (2002). The advantages of using
+standardized scores in causal analysis. *Human Communication Research*,
+*28*(4), 552–561. <https://doi.org/10.1111/j.1468-2958.2002.tb00823.x>
+
+</div>
+
+<div id="ref-Jackson-Gillaspy-PurcStephenson-2009" class="csl-entry">
+
+Jackson, D. L., Gillaspy, J. A., & Purc-Stephenson, R. (2009). Reporting
+practices in confirmatory factor analysis: An overview and some
+recommendations. *Psychological Methods*, *14*(1), 6–23.
+<https://doi.org/10.1037/a0014694>
+
+</div>
+
 <div id="ref-Jahng-Wood-Trull-2008" class="csl-entry">
 
 Jahng, S., Wood, P. K., & Trull, T. J. (2008). Analysis of affective
@@ -669,11 +926,28 @@ Software*, *20*(8). <https://doi.org/10.18637/jss.v020.i08>
 
 </div>
 
+<div id="ref-Kelley-Maxwell-2003" class="csl-entry">
+
+Kelley, K., & Maxwell, S. E. (2003). Sample size for multiple
+regression: Obtaining regression coefficients that are accurate, not
+simply significant. *Psychological Methods*, *8*(3), 305–321.
+<https://doi.org/10.1037/1082-989x.8.3.305>
+
+</div>
+
 <div id="ref-Kenny-Korchmaros-Bolger-2003" class="csl-entry">
 
 Kenny, D. A., Korchmaros, J. D., & Bolger, N. (2003). Lower level
 mediation in multilevel models. *Psychological Methods*, *8*(2),
 115–128. <https://doi.org/10.1037/1082-989x.8.2.115>
+
+</div>
+
+<div id="ref-Kenward-Carpenter-2007" class="csl-entry">
+
+Kenward, M. G., & Carpenter, J. (2007). Multiple imputation: Current
+perspectives. *Statistical Methods in Medical Research*, *16*(3),
+199–218. <https://doi.org/10.1177/0962280206075304>
 
 </div>
 
@@ -695,6 +969,24 @@ Yonkers, K. A. (2008). Co-morbid major depression and generalized
 anxiety disorders in the National Comorbidity Survey follow-up.
 *Psychological Medicine*, *38*(3), 365–374.
 <https://doi.org/10.1017/s0033291707002012>
+
+</div>
+
+<div id="ref-Kieffer-Reese-Thompson-2001" class="csl-entry">
+
+Kieffer, K. M., Reese, R. J., & Thompson, B. (2001). Statistical
+techniques employed in AERJ and JCP articles from 1988 to 1997: A
+methodological review. *The Journal of Experimental Education*, *69*(3),
+280–309. <https://doi.org/10.1080/00220970109599489>
+
+</div>
+
+<div id="ref-King-Honaker-Joseph-etal-2001" class="csl-entry">
+
+King, G., Honaker, J., Joseph, A., & Scheve, K. (2001). Analyzing
+incomplete political science data: An alternative algorithm for multiple
+imputation. *American Political Science Review*, *95*(1), 49–69.
+<https://doi.org/10.1017/s0003055401000235>
 
 </div>
 
@@ -761,6 +1053,14 @@ Lewandowski, D., Kurowicka, D., & Joe, H. (2009). Generating random
 correlation matrices based on vines and extended onion method. *Journal
 of Multivariate Analysis*, *100*(9), 1989–2001.
 <https://doi.org/10.1016/j.jmva.2009.04.008>
+
+</div>
+
+<div id="ref-Loh-2009" class="csl-entry">
+
+Loh, W.-Y. (2009). Improving the precision of classification trees. *The
+Annals of Applied Statistics*, *3*(4), 1710–1737.
+<https://doi.org/10.1214/09-aoas260>
 
 </div>
 
@@ -835,6 +1135,23 @@ resampling methods. *Multivariate Behavioral Research*, *39*(1), 99–128.
 
 </div>
 
+<div id="ref-Magnus-2007" class="csl-entry">
+
+Magnus, J. R. (2007). The asymptotic variance of the pseudo maximum
+likelihood estimator. *Econometric Theory*, *23*(05), 1022.
+<https://doi.org/10.1017/s0266466607070417>
+
+</div>
+
+<div id="ref-Mallinckrodt-Abraham-Wei-etal-2006" class="csl-entry">
+
+Mallinckrodt, B., Abraham, W. T., Wei, M., & Russell, D. W. (2006).
+Advances in testing the statistical significance of mediation effects.
+*Journal of Counseling Psychology*, *53*(3), 372–378.
+<https://doi.org/10.1037/0022-0167.53.3.372>
+
+</div>
+
 <div id="ref-Maxwell-Cole-2007" class="csl-entry">
 
 Maxwell, S. E., & Cole, D. A. (2007). Bias in cross-sectional analyses
@@ -848,6 +1165,21 @@ of longitudinal mediation. *Psychological Methods*, *12*(1), 23–44.
 McArdle, J. J. (2009). Latent variable modeling of differences and
 changes with longitudinal data. *Annual Review of Psychology*, *60*(1),
 577–605. <https://doi.org/10.1146/annurev.psych.60.110707.163612>
+
+</div>
+
+<div id="ref-McDonald-2009" class="csl-entry">
+
+McDonald, G. C. (2009). Ridge regression. *WIREs Computational
+Statistics*, *1*(1), 93–100. <https://doi.org/10.1002/wics.14>
+
+</div>
+
+<div id="ref-McDonald-Ho-2002" class="csl-entry">
+
+McDonald, R. P., & Ho, M.-H. R. (2002). Principles and practice in
+reporting structural equation analyses. *Psychological Methods*, *7*(1),
+64–82. <https://doi.org/10.1037/1082-989x.7.1.64>
 
 </div>
 
@@ -904,12 +1236,54 @@ personality, and age on daily negative affect. *Journal of Personality*,
 
 </div>
 
+<div id="ref-Murphy-VanDerVaart-2000" class="csl-entry">
+
+Murphy, S. A., & Van Der Vaart, A. W. (2000). On profile likelihood.
+*Journal of the American Statistical Association*, *95*(450), 449–465.
+<https://doi.org/10.1080/01621459.2000.10474219>
+
+</div>
+
+<div id="ref-Murrell-Ihaka-2000" class="csl-entry">
+
+Murrell, P., & Ihaka, R. (2000). An approach to providing mathematical
+annotation in plots. *Journal of Computational and Graphical
+Statistics*, *9*(3), 582–599.
+<https://doi.org/10.1080/10618600.2000.10474900>
+
+</div>
+
 <div id="ref-Muthen-Muthen-2000" class="csl-entry">
 
 Muthén, B. O., & Muthén, L. K. (2000). Integrating person-centered and
 variable-centered analyses: Growth mixture modeling with latent
 trajectory classes. *Alcoholism: Clinical and Experimental Research*,
 *24*(6), 882–891. <https://doi.org/10.1111/j.1530-0277.2000.tb02070.x>
+
+</div>
+
+<div id="ref-Nakagawa-Cuthill-2007" class="csl-entry">
+
+Nakagawa, S., & Cuthill, I. C. (2007). Effect size, confidence interval
+and statistical significance: A practical guide for biologists.
+*Biological Reviews*, *82*(4), 591–605.
+<https://doi.org/10.1111/j.1469-185x.2007.00027.x>
+
+</div>
+
+<div id="ref-Nickerson-2000" class="csl-entry">
+
+Nickerson, R. S. (2000). Null hypothesis significance testing: A review
+of an old and continuing controversy. *Psychological Methods*, *5*(2),
+241–301. <https://doi.org/10.1037/1082-989x.5.2.241>
+
+</div>
+
+<div id="ref-Nielsen-2003" class="csl-entry">
+
+Nielsen, S. F. (2003). Proper and improper multiple imputation.
+*International Statistical Review*, *71*(3), 593–607.
+<https://doi.org/10.1111/j.1751-5823.2003.tb00214.x>
 
 </div>
 
@@ -929,6 +1303,33 @@ Odgers, C. L., Mulvey, E. P., Skeem, J. L., Gardner, W., Lidz, C. W., &
 Schubert, C. (2009). Capturing the ebb and flow of psychiatric symptoms
 with dynamical systems models. *American Journal of Psychiatry*,
 *166*(5), 575–582. <https://doi.org/10.1176/appi.ajp.2008.08091398>
+
+</div>
+
+<div id="ref-Ohtani-2000" class="csl-entry">
+
+Ohtani, K. (2000). Bootstrapping $R^2$ and adjusted $R^2$ in regression
+analysis. *Economic Modelling*, *17*(4), 473–483.
+<https://doi.org/10.1016/s0264-9993(99)00034-6>
+
+</div>
+
+<div id="ref-Olejnik-Algina-2003" class="csl-entry">
+
+Olejnik, S., & Algina, J. (2003). Generalized eta and omega squared
+statistics: Measures of effect size for some common research designs.
+*Psychological Methods*, *8*(4), 434–447.
+<https://doi.org/10.1037/1082-989x.8.4.434>
+
+</div>
+
+<div id="ref-Olsson-Foss-Breivik-2004" class="csl-entry">
+
+Olsson, U. H., Foss, T., & Breivik, E. (2004). Two equivalent
+discrepancy functions for maximum likelihood estimation: Do their test
+statistics follow a non-central chi-square distribution under model
+misspecification? *Sociological Methods & Research*, *32*(4), 453–500.
+<https://doi.org/10.1177/0049124103258131>
 
 </div>
 
@@ -954,6 +1355,15 @@ Patrick, M. E., & Maggs, J. L. (2008). Short-term changes in plans to
 drink and importance of positive and negative alcohol consequences.
 *Journal of Adolescence*, *31*(3), 307–321.
 <https://doi.org/10.1016/j.adolescence.2007.06.002>
+
+</div>
+
+<div id="ref-Paxton-Curran-Bollen-etal-2001" class="csl-entry">
+
+Paxton, P., Curran, P. J., Bollen, K. A., Kirby, J., & Chen, F. (2001).
+Monte Carlo experiments: Design and implementation. *Structural Equation
+Modeling: A Multidisciplinary Journal*, *8*(2), 287–312.
+<https://doi.org/10.1207/s15328007sem0802_7>
 
 </div>
 
@@ -1039,12 +1449,45 @@ Clinical and Experimental Research*, *31*(2), 185–199.
 
 </div>
 
+<div id="ref-Reiter-Raghunathan-2007" class="csl-entry">
+
+Reiter, J. P., & Raghunathan, T. E. (2007). The multiple adaptations of
+multiple imputation. *Journal of the American Statistical Association*,
+*102*(480), 1462–1471. <https://doi.org/10.1198/016214507000000932>
+
+</div>
+
 <div id="ref-Riley-2009" class="csl-entry">
 
 Riley, R. D. (2009). Multivariate meta-analysis: The effect of ignoring
 within-study correlation. *Journal of the Royal Statistical Society.
 Series A (Statistics in Society)*, *172*(4), 789–811.
 <https://doi.org/10.1111/j.1467-985x.2008.00593.x>
+
+</div>
+
+<div id="ref-Robinson-Whittaker-Williams-etal-2003" class="csl-entry">
+
+Robinson, D. H., Whittaker, T. A., Williams, N. J., & Beretvas, S. N.
+(2003). It’s not effect sizes so much as comments about their magnitude
+that mislead readers. *The Journal of Experimental Education*, *72*(1),
+51–64. <https://doi.org/10.1080/00220970309600879>
+
+</div>
+
+<div id="ref-Royston-2004" class="csl-entry">
+
+Royston, P. (2004). Multiple imputation of missing values. *The Stata
+Journal: Promoting Communications on Statistics and Stata*, *4*(3),
+227–241. <https://doi.org/10.1177/1536867x0400400301>
+
+</div>
+
+<div id="ref-Royston-2005" class="csl-entry">
+
+Royston, P. (2005). Multiple imputation of missing values: update. *The
+Stata Journal: Promoting Communications on Statistics and Stata*,
+*5*(2), 188–201. <https://doi.org/10.1177/1536867x0500500204>
 
 </div>
 
@@ -1063,6 +1506,14 @@ Sakai, J. T., Mikulich-Gilbertson, S. K., Long, R. J., & Crowley, T. J.
 (2006). Validity of transdermal alcohol monitoring: Fixed and
 self-regulated dosing. *Alcoholism: Clinical and Experimental Research*,
 *30*(1), 26–33. <https://doi.org/10.1111/j.1530-0277.2006.00004.x>
+
+</div>
+
+<div id="ref-Satorra-Bentler-2001" class="csl-entry">
+
+Satorra, A., & Bentler, P. M. (2001). A scaled difference chi-square
+test statistic for moment structure analysis. *Psychometrika*, *66*(4),
+507–514. <https://doi.org/10.1007/bf02296192>
 
 </div>
 
@@ -1150,6 +1601,22 @@ nonexperimental studies: New procedures and recommendations.
 
 </div>
 
+<div id="ref-Sinharay-Stern-Russell-2001" class="csl-entry">
+
+Sinharay, S., Stern, H. S., & Russell, D. (2001). The use of multiple
+imputation for the analysis of missing data. *Psychological Methods*,
+*6*(4), 317–329. <https://doi.org/10.1037/1082-989x.6.4.317>
+
+</div>
+
+<div id="ref-Skrondal-2000" class="csl-entry">
+
+Skrondal, A. (2000). Design and analysis of Monte Carlo experiments:
+Attacking the conventional wisdom. *Multivariate Behavioral Research*,
+*35*(2), 137–167. <https://doi.org/10.1207/s15327906mbr3502_1>
+
+</div>
+
 <div id="ref-Skrondal-Laake-2001" class="csl-entry">
 
 Skrondal, A., & Laake, P. (2001). Regression among factor scores.
@@ -1217,6 +1684,15 @@ Association*, *100*(471), 841–852.
 
 </div>
 
+<div id="ref-Steiger-2004" class="csl-entry">
+
+Steiger, J. H. (2004). Beyond the $F$ test: Effect size confidence
+intervals and tests of close fit in the analysis of variance and
+contrast analysis. *Psychological Methods*, *9*(2), 164–182.
+<https://doi.org/10.1037/1082-989x.9.2.164>
+
+</div>
+
 <div id="ref-Stoel-Garre-Dolan-etal-2006" class="csl-entry">
 
 <span class="nocase">Stoel, R. D., Garre, F. G., Dolan, C., & van den
@@ -1224,6 +1700,25 @@ Wittenboer, G.</span> (2006). On the likelihood ratio test in structural
 equation modeling when parameters are subject to boundary constraints.
 *Psychological Methods*, *11*(4), 439–455.
 <https://doi.org/10.1037/1082-989x.11.4.439>
+
+</div>
+
+<div id="ref-Strobl-Boulesteix-Zeileis-etal-2007" class="csl-entry">
+
+Strobl, C., Boulesteix, A.-L., Zeileis, A., & Hothorn, T. (2007). Bias
+in random forest variable importance measures: Illustrations, sources
+and a solution. *BMC Bioinformatics*, *8*(1).
+<https://doi.org/10.1186/1471-2105-8-25>
+
+</div>
+
+<div id="ref-Strobl-Malley-Tutz-2009" class="csl-entry">
+
+Strobl, C., Malley, J., & Tutz, G. (2009). An introduction to recursive
+partitioning: Rationale, application, and characteristics of
+classification and regression trees, bagging, and random forests.
+*Psychological Methods*, *14*(4), 323–348.
+<https://doi.org/10.1037/a0016973>
 
 </div>
 
@@ -1250,6 +1745,14 @@ Research*, *24*(4), 422–423.
 Taylor, A. B., MacKinnon, D. P., & Tein, J.-Y. (2008). Tests of the
 three-path mediated effect. *Organizational Research Methods*, *11*(2),
 241–269. <https://doi.org/10.1177/1094428107300344>
+
+</div>
+
+<div id="ref-Thompson-2007" class="csl-entry">
+
+Thompson, B. (2007). Effect sizes, confidence intervals, and confidence
+intervals for effect sizes. *Psychology in the Schools*, *44*(5),
+423–432. <https://doi.org/10.1002/pits.20234>
 
 </div>
 
@@ -1316,6 +1819,14 @@ heterogeneity in meta-analysis. *Statistics in Medicine*, *26*(1),
 
 </div>
 
+<div id="ref-West-2001" class="csl-entry">
+
+West, S. G. (2001). New approaches to missing data in psychological
+research: Introduction to the special section. *Psychological Methods*,
+*6*(4), 315–316. <https://doi.org/10.1037/1082-989x.6.4.315>
+
+</div>
+
 <div id="ref-Wills-Resko-Ainette-etal-2004" class="csl-entry">
 
 Wills, T. A., Resko, J. A., Ainette, M. G., & Mendoza, D. (2004). Role
@@ -1334,6 +1845,23 @@ Analysis*, *50*(4), 1090–1104.
 
 </div>
 
+<div id="ref-Yin-Fan-2001" class="csl-entry">
+
+Yin, P., & Fan, X. (2001). Estimating $R^2$ shrinkage in multiple
+regression: A comparison of different analytical methods. *The Journal
+of Experimental Education*, *69*(2), 203–224.
+<https://doi.org/10.1080/00220970109600656>
+
+</div>
+
+<div id="ref-Yuan-2005" class="csl-entry">
+
+Yuan, K.-H. (2005). Fit indices versus test statistics. *Multivariate
+Behavioral Research*, *40*(1), 115–148.
+<https://doi.org/10.1207/s15327906mbr4001_5>
+
+</div>
+
 <div id="ref-Yuan-Bentler-2000" class="csl-entry">
 
 Yuan, K.-H., & Bentler, P. M. (2000). Three likelihood-based methods for
@@ -1343,11 +1871,90 @@ mean and covariance structure analysis with nonnormal missing data.
 
 </div>
 
+<div id="ref-Yuan-Bentler-2004" class="csl-entry">
+
+Yuan, K.-H., & Bentler, P. M. (2004). On chi-square difference and z
+tests in mean and covariance structure analysis when the base model is
+misspecified. *Educational and Psychological Measurement*, *64*(5),
+737–757. <https://doi.org/10.1177/0013164404264853>
+
+</div>
+
+<div id="ref-Yuan-Bentler-Zhang-2005" class="csl-entry">
+
+Yuan, K.-H., Bentler, P. M., & Zhang, W. (2005). The effect of skewness
+and kurtosis on mean and covariance structure analysis: The univariate
+case and its multivariate implication. *Sociological Methods &
+Research*, *34*(2), 240–258. <https://doi.org/10.1177/0049124105280200>
+
+</div>
+
+<div id="ref-Yuan-Chan-2005" class="csl-entry">
+
+Yuan, K.-H., & Chan, W. (2005). On nonequivalence of several procedures
+of structural equation modeling. *Psychometrika*, *70*(4), 791–798.
+<https://doi.org/10.1007/s11336-001-0930-9>
+
+</div>
+
+<div id="ref-Yuan-Chan-Bentler-2000" class="csl-entry">
+
+Yuan, K.-H., Chan, W., & Bentler, P. M. (2000). Robust transformation
+with applications to structural equation modelling. *British Journal of
+Mathematical and Statistical Psychology*, *53*(1), 31–50.
+<https://doi.org/10.1348/000711000159169>
+
+</div>
+
+<div id="ref-Yuan-Hayashi-2003" class="csl-entry">
+
+Yuan, K.-H., & Hayashi, K. (2003). Bootstrap approach to inference and
+power analysis based on three test statistics for covariance structure
+models. *British Journal of Mathematical and Statistical Psychology*,
+*56*(1), 93–110. <https://doi.org/10.1348/000711003321645368>
+
+</div>
+
+<div id="ref-Yuan-Hayashi-2006" class="csl-entry">
+
+Yuan, K.-H., & Hayashi, K. (2006). Standard errors in covariance
+structure models: Asymptotics versus bootstrap. *British Journal of
+Mathematical and Statistical Psychology*, *59*(2), 397–417.
+<https://doi.org/10.1348/000711005x85896>
+
+</div>
+
+<div id="ref-Yuan-Lambert-Fouladi-2004" class="csl-entry">
+
+Yuan, K.-H., Lambert, P. L., & Fouladi, R. T. (2004). Mardia’s
+multivariate kurtosis with missing data. *Multivariate Behavioral
+Research*, *39*(3), 413–437.
+<https://doi.org/10.1207/s15327906mbr3903_2>
+
+</div>
+
+<div id="ref-Yuan-Lu-2008" class="csl-entry">
+
+Yuan, K.-H., & Lu, L. (2008). SEM with missing data and unknown
+population distributions using two-stage ML: Theory and its application.
+*Multivariate Behavioral Research*, *43*(4), 621–652.
+<https://doi.org/10.1080/00273170802490699>
+
+</div>
+
 <div id="ref-Yuan-MacKinnon-2009" class="csl-entry">
 
 Yuan, Y., & MacKinnon, D. P. (2009). Bayesian mediation analysis.
 *Psychological Methods*, *14*(4), 301–322.
 <https://doi.org/10.1037/a0016972>
+
+</div>
+
+<div id="ref-Zabell-2008" class="csl-entry">
+
+Zabell, S. L. (2008). On Student’s 1908 article “the probable error of a
+mean.” *Journal of the American Statistical Association*, *103*(481),
+1–7. <https://doi.org/10.1198/016214508000000030>
 
 </div>
 
@@ -1384,6 +1991,14 @@ matrix estimators. *Journal of Statistical Software*, *11*(10).
 Zeileis, A. (2006). Object-oriented computation of sandwich estimators.
 *Journal of Statistical Software*, *16*(9).
 <https://doi.org/10.18637/jss.v016.i09>
+
+</div>
+
+<div id="ref-Zou-2007" class="csl-entry">
+
+Zou, G. Y. (2007). Toward using confidence intervals to compare
+correlations. *Psychological Methods*, *12*(4), 399–413.
+<https://doi.org/10.1037/1082-989x.12.4.399>
 
 </div>
 
