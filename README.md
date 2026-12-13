@@ -1,7 +1,7 @@
 lib-2000-2009-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-12 16:48:58
+2026-12-13 04:29:48
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -1149,6 +1149,14 @@ Mallinckrodt, B., Abraham, W. T., Wei, M., & Russell, D. W. (2006).
 Advances in testing the statistical significance of mediation effects.
 *Journal of Counseling Psychology*, *53*(3), 372–378.
 <https://doi.org/10.1037/0022-0167.53.3.372>
+
+</div>
+
+<div id="ref-Masten-2001" class="csl-entry">
+
+Masten, A. S. (2001). Ordinary magic: Resilience processes in
+development. *American Psychologist*, *56*(3), 227–238.
+<https://doi.org/10.1037/0003-066x.56.3.227>
 
 </div>
 
