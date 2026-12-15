@@ -1,7 +1,7 @@
 lib-2000-2009-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-13 04:38:52
+2026-12-15 20:07:20
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -213,6 +213,15 @@ Breiman, L. (2001). Random forests. *Machine Learning*, *45*(1), 5–32.
 
 </div>
 
+<div id="ref-Brown-Wang-Sandler-2008" class="csl-entry">
+
+Brown, C. H., Wang, W., & Sandler, I. (2008). Examining how context
+changes intervention impact: The use of effect sizes in multilevel
+mixture meta-analysis. *Child Development Perspectives*, *2*(3),
+198–205. <https://doi.org/10.1111/j.1750-8606.2008.00065.x>
+
+</div>
+
 <div id="ref-Buehlmann-2002" class="csl-entry">
 
 Bühlmann, P. (2002). Bootstraps for time series. *Statistical Science*,
@@ -418,6 +427,14 @@ Collins, L. M., Schafer, J. L., & Kam, C.-M. (2001). A comparison of
 inclusive and restrictive strategies in modern missing data procedures.
 *Psychological Methods*, *6*(4), 330–351.
 <https://doi.org/10.1037/1082-989x.6.4.330>
+
+</div>
+
+<div id="ref-Cortes-Mohri-Riley-etal-2008" class="csl-entry">
+
+Cortes, C., Mohri, M., Riley, M., & Rostamizadeh, A. (2008). Sample
+selection bias correction theory. *Lecture Notes in Computer Science*,
+38–53. <https://doi.org/10.1007/978-3-540-87987-9_8>
 
 </div>
 
@@ -742,6 +759,14 @@ integrated trait-state model. *Journal of Research in Personality*,
 
 </div>
 
+<div id="ref-Hardle-Horowitz-Kreiss-2003" class="csl-entry">
+
+Härdle, W., Horowitz, J. L., & Kreiss, J.-P. (2003). Bootstrap methods
+for time series. *International Statistical Review*, *71*(2), 435–459.
+<https://doi.org/10.1111/j.1751-5823.2003.tb00485.x>
+
+</div>
+
 <div id="ref-Harel-Zhou-2007" class="csl-entry">
 
 Harel, O., & Zhou, X.-H. (2007). Multiple imputation: Review of theory,
@@ -891,6 +916,14 @@ standardized scores in causal analysis. *Human Communication Research*,
 
 </div>
 
+<div id="ref-Ibrahim-Molenberghs-2009" class="csl-entry">
+
+Ibrahim, J. G., & Molenberghs, G. (2009). Missing data methods in
+longitudinal studies: A review. *TEST*, *18*(1), 1–43.
+<https://doi.org/10.1007/s11749-009-0138-x>
+
+</div>
+
 <div id="ref-Jackson-Gillaspy-PurcStephenson-2009" class="csl-entry">
 
 Jackson, D. L., Gillaspy, J. A., & Purc-Stephenson, R. (2009). Reporting
@@ -987,6 +1020,15 @@ King, G., Honaker, J., Joseph, A., & Scheve, K. (2001). Analyzing
 incomplete political science data: An alternative algorithm for multiple
 imputation. *American Political Science Review*, *95*(1), 49–69.
 <https://doi.org/10.1017/s0003055401000235>
+
+</div>
+
+<div id="ref-Kolenikov-2009" class="csl-entry">
+
+Kolenikov, S. (2009). Confirmatory factor analysis using
+<span class="nocase">confa</span>. *The Stata Journal: Promoting
+Communications on Statistics and Stata*, *9*(3), 329–373.
+<https://doi.org/10.1177/1536867x0900900301>
 
 </div>
 
@@ -1499,6 +1541,14 @@ Stata Journal: Promoting Communications on Statistics and Stata*,
 
 </div>
 
+<div id="ref-Rubin-2005" class="csl-entry">
+
+Rubin, D. B. (2005). Causal inference using potential outcomes: Design,
+modeling, decisions. *Journal of the American Statistical Association*,
+*100*(469), 322–331. <https://doi.org/10.1198/016214504000001880>
+
+</div>
+
 <div id="ref-Rucker-Schwarzer-Carpenter-etal-2008" class="csl-entry">
 
 Rücker, G., Schwarzer, G., Carpenter, J. R., & Schumacher, M. (2008).
@@ -1841,6 +1891,15 @@ Wills, T. A., Resko, J. A., Ainette, M. G., & Mendoza, D. (2004). Role
 of parent support and peer support in adolescent substance use: A test
 of mediated effects. *Psychology of Addictive Behaviors*, *18*(2),
 122–134. <https://doi.org/10.1037/0893-164x.18.2.122>
+
+</div>
+
+<div id="ref-Xia-Weng-Zhang-etal-2005" class="csl-entry">
+
+Xia, Y., Weng, S., Zhang, C., & Li, S. (2005). Mixture random effect
+model based meta-analysis for medical data mining. *Lecture Notes in
+Computer Science*, *3587*, 630–640.
+<https://doi.org/10.1007/11510888_62>
 
 </div>
 
