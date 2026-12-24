@@ -1,7 +1,7 @@
 lib-2000-2009-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-18 00:24:02
+2026-12-24 02:00:25
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -76,6 +76,15 @@ Almeida, D. M. (2005). Resilience and vulnerability to daily stressors
 assessed via diary methods. *Current Directions in Psychological
 Science*, *14*(2), 64–68.
 <https://doi.org/10.1111/j.0963-7214.2005.00336.x>
+
+</div>
+
+<div id="ref-Almeida-Piazza-Stawski-2009" class="csl-entry">
+
+Almeida, D. M., Piazza, J. R., & Stawski, R. S. (2009). Interindividual
+differences and intraindividual variability in the cortisol awakening
+response: An examination of age and gender. *Psychology and Aging*,
+*24*(4), 819–827. <https://doi.org/10.1037/a0017910>
 
 </div>
 
@@ -466,6 +475,14 @@ Theory and Methods*, *37*(20), 3329–3330.
 
 </div>
 
+<div id="ref-Cudeck-Klebe-2002" class="csl-entry">
+
+Cudeck, R., & Klebe, K. J. (2002). Multiphase mixed-effects models for
+repeated measures data. *Psychological Methods*, *7*(1), 41–63.
+<https://doi.org/10.1037/1082-989x.7.1.41>
+
+</div>
+
 <div id="ref-Cumming-Finch-2001" class="csl-entry">
 
 Cumming, G., & Finch, S. (2001). A primer on the understanding, use, and
@@ -480,6 +497,14 @@ noncentral distributions. *Educational and Psychological Measurement*,
 Curran, P. J., & Hussong, A. M. (2009). Integrative data analysis: The
 simultaneous analysis of multiple data sets. *Psychological Methods*,
 *14*(2), 81–100. <https://doi.org/10.1037/a0015914>
+
+</div>
+
+<div id="ref-Davidson-Flachaire-2008" class="csl-entry">
+
+Davidson, R., & Flachaire, E. (2008). The wild bootstrap, tamed at last.
+*Journal of Econometrics*, *146*(1), 162–169.
+<https://doi.org/10.1016/j.jeconom.2008.08.003>
 
 </div>
 
@@ -547,6 +572,14 @@ Fairchild, A. J., MacKinnon, D. P., Taborga, M. P., & Taylor, A. B.
 (2009). $R^2$ effect-size measures for mediation analysis. *Behavior
 Research Methods*, *41*(2), 486–498.
 <https://doi.org/10.3758/brm.41.2.486>
+
+</div>
+
+<div id="ref-Fan-Zhang-2008" class="csl-entry">
+
+Fan, J., & Zhang, W. (2008). Statistical methods with varying
+coefficient models. *Statistics and Its Interface*, *1*(1), 179–195.
+<https://doi.org/10.4310/sii.2008.v1.n1.a15>
 
 </div>
 
@@ -1023,6 +1056,22 @@ imputation. *American Political Science Review*, *95*(1), 49–69.
 
 </div>
 
+<div id="ref-Kirkpatrick-Meyer-2004" class="csl-entry">
+
+Kirkpatrick, M., & Meyer, K. (2004). Direct estimation of genetic
+principal components. *Genetics*, *168*(4), 2295–2306.
+<https://doi.org/10.1534/genetics.104.029181>
+
+</div>
+
+<div id="ref-Klemera-Doubal-2006" class="csl-entry">
+
+Klemera, P., & Doubal, S. (2006). A new approach to the concept and
+computation of biological age. *Mechanisms of Ageing and Development*,
+*127*(3), 240–248. <https://doi.org/10.1016/j.mad.2005.10.004>
+
+</div>
+
 <div id="ref-Kolenikov-2009" class="csl-entry">
 
 Kolenikov, S. (2009). Confirmatory factor analysis using
@@ -1249,6 +1298,40 @@ correlation coefficient under the fixed and random regression models: A
 computer program and useful standard tables. *Educational and
 Psychological Measurement*, *61*(4), 650–667.
 <https://doi.org/10.1177/00131640121971419>
+
+</div>
+
+<div id="ref-Meyer-2008" class="csl-entry">
+
+Meyer, K. (2008). Parameter expansion for estimation of reduced rank
+covariance matrices. *Genetics Selection Evolution*, *40*(1), 3–24.
+<https://doi.org/10.1186/1297-9686-40-1-3>
+
+</div>
+
+<div id="ref-Meyer-Kirkpatrick-2005" class="csl-entry">
+
+Meyer, K., & Kirkpatrick, M. (2005). Restricted maximum likelihood
+estimation of genetic principal components and smoothed covariance
+matrices. *Genetics Selection Evolution*, *37*(1), 1–30.
+<https://doi.org/10.1186/1297-9686-37-1-1>
+
+</div>
+
+<div id="ref-Meyer-Kirkpatrick-2008" class="csl-entry">
+
+Meyer, K., & Kirkpatrick, M. (2008). Perils of parsimony: Properties of
+reduced-rank estimates of genetic covariance matrices. *Genetics*,
+*180*(2), 1153–1166. <https://doi.org/10.1534/genetics.108.090159>
+
+</div>
+
+<div id="ref-Miyazaki-Frank-2006" class="csl-entry">
+
+Miyazaki, Y., & Frank, K. A. (2006). A hierarchical linear model with
+factor analysis structure at level 2. *Journal of Educational and
+Behavioral Statistics*, *31*(2), 125–156.
+<https://doi.org/10.3102/10769986031002125>
 
 </div>
 
@@ -1823,6 +1906,15 @@ between emotional awareness and facets of affective instability.
 
 </div>
 
+<div id="ref-Thompson-Cullis-Smith-etal-2003" class="csl-entry">
+
+Thompson, R., Cullis, B., Smith, A., & Gilmour, A. (2003). A sparse
+implementation of the average information algorithm for factor analytic
+and reduced rank variance models. *Australian & New Zealand Journal of
+Statistics*, *45*(4), 445–459. <https://doi.org/10.1111/1467-842x.00297>
+
+</div>
+
 <div id="ref-Thompson-Higgins-2002" class="csl-entry">
 
 Thompson, S. G., & Higgins, J. P. T. (2002). How should meta-regression
@@ -1874,6 +1966,18 @@ approach and meta-regression. *Statistics in Medicine*, *21*(4),
 Viechtbauer, W. (2007). Confidence intervals for the amount of
 heterogeneity in meta-analysis. *Statistics in Medicine*, *26*(1),
 37–52. <https://doi.org/10.1002/sim.2514>
+
+</div>
+
+<div id="ref-Vreeburg-Kruijtzer-vanPelt-etal-2009" class="csl-entry">
+
+<span class="nocase">Vreeburg, S. A., Kruijtzer, B. P., van Pelt, J.,
+van Dyck, R., DeRijk, R. H., Hoogendijk, W. J. G., Smit, J. H., Zitman,
+F. G., & Penninx, B. W. J. H.</span> (2009). Associations between
+sociodemographic, sampling and health factors and various salivary
+cortisol indicators in a large sample without psychopathology.
+*Psychoneuroendocrinology*, *34*(8), 1109–1120.
+<https://doi.org/10.1016/j.psyneuen.2009.04.024>
 
 </div>
 
