@@ -112,6 +112,20 @@
   publisher = {American Psychological Association (APA)},
 }
 
+@Article{AlMohy-Higham-2009,
+  author = {Awad H. Al-Mohy and Nicholas J. Higham},
+  date = {2009-01},
+  journaltitle = {SIAM Journal on Matrix Analysis and Applications},
+  title = {Computing the {Fr{\'e}chet} derivative of the matrix exponential, with an application to condition number estimation},
+  doi = {10.1137/080716426},
+  issn = {0895-4798},
+  number = {4},
+  pages = {1639--1657},
+  volume = {30},
+  abstract = {The matrix exponential is a much-studied matrix function having many applications. The Fr{\'e}chet derivative of the matrix exponential describes the first-order sensitivity of $e^A$ to perturbations in A and its norm determines a condition number for $e^A$. Among the numerous methods for computing $e^A$ the scaling and squaring method is the most widely used. We show that the implementation of the method in [N. J. Higham, The scaling and squaring method for the matrix exponential revisited, SIAM J. Matrix Anal. Appl., 26 (2005), pp. 1179--1193] can be extended to compute both $e^A$ and the Fr{\'e}chet derivative at A in the direction E, denoted by $L(A,E)$, at a cost about three times that for computing $e^A$ alone. The algorithm is derived from the scaling and squaring method by differentiating the Pad{\'e} approximants and the squaring recurrence, reusing quantities computed during the evaluation of the Pad{\'e} approximant, and intertwining the recurrences in the squaring phase. To guide the choice of algorithmic parameters, an extension of the existing backward error analysis for the scaling and squaring method is developed which shows that, modulo rounding errors, the approximations obtained are $e^{A+\Delta A}$ and $L(A+\Delta A,E+\Delta E)$, with the same $\Delta A$ in both cases, and with computable bounds on $\|\Delta A\|$ and $\|\Delta E\|$. The algorithm for $L(A,E)$ is used to develop an algorithm that computes $e^A$ together with an estimate of its condition number. In addition to results specific to the exponential, we develop some results and techniques for arbitrary functions. We show how a matrix iteration for $f(A)$ yields an iteration for the Fr{\'e}chet derivative and show how to efficiently compute the Fr{\'e}chet derivative of a power series. We also show that a matrix polynomial and its Fr{\'e}chet derivative can be evaluated at a cost at most three times that of computing the polynomial itself and give a general framework for evaluating a matrix function and its Fr{\'e}chet derivative via Pad{\'e} approximation.},
+  publisher = {Society for Industrial \& Applied Mathematics (SIAM)},
+}
+
 @Article{Andrews-2000,
   author = {Donald W. K. Andrews},
   date = {2000-03},
