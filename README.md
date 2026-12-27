@@ -1,7 +1,7 @@
 lib-2000-2009-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-24 02:05:03
+2026-12-27 06:37:35
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -85,6 +85,16 @@ Almeida, D. M., Piazza, J. R., & Stawski, R. S. (2009). Interindividual
 differences and intraindividual variability in the cortisol awakening
 response: An examination of age and gender. *Psychology and Aging*,
 *24*(4), 819–827. <https://doi.org/10.1037/a0017910>
+
+</div>
+
+<div id="ref-AlMohy-Higham-2009" class="csl-entry">
+
+Al-Mohy, A. H., & Higham, N. J. (2009). Computing the
+<span class="nocase">Fr<span class="nocase">é</span>chet</span>
+derivative of the matrix exponential, with an application to condition
+number estimation. *SIAM Journal on Matrix Analysis and Applications*,
+*30*(4), 1639–1657. <https://doi.org/10.1137/080716426>
 
 </div>
 
