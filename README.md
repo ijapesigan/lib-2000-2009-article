@@ -1,7 +1,7 @@
 lib-2000-2009-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-27 11:39:07
+2026-12-29 05:48:46
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -785,6 +785,15 @@ Science*, *18*(2). <https://doi.org/10.1214/ss/1063994970>
 
 </div>
 
+<div id="ref-Hamaker-2005" class="csl-entry">
+
+Hamaker, E. L. (2005). Conditions for the equivalence of the
+autoregressive latent trajectory model and a latent growth curve model
+with autoregressive disturbances. *Sociological Methods & Research*,
+*33*(3), 404–416. <https://doi.org/10.1177/0049124104270220>
+
+</div>
+
 <div id="ref-Hamaker-Dolan-Molenaar-2005" class="csl-entry">
 
 Hamaker, E. L., Dolan, C. V., & Molenaar, P. C. M. (2005). Statistical
@@ -982,6 +991,16 @@ Jahng, S., Wood, P. K., & Trull, T. J. (2008). Analysis of affective
 instability in ecological momentary assessment: Indices using successive
 difference and group comparison via multilevel modeling. *Psychological
 Methods*, *13*(4), 354–375. <https://doi.org/10.1037/a0014173>
+
+</div>
+
+<div id="ref-Juth-Smyth-Santuzzi-2008" class="csl-entry">
+
+Juth, V., Smyth, J. M., & Santuzzi, A. M. (2008). How do you feel?
+Self-esteem predicts affect, stress, social interaction, and symptom
+severity during daily life in patients with chronic illness. *Journal of
+Health Psychology*, *13*(7), 884–894.
+<https://doi.org/10.1177/1359105308095062>
 
 </div>
 
@@ -1571,6 +1590,14 @@ Ram, N., & Gerstorf, D. (2009). Time-structured and net intraindividual
 variability: Tools for examining the development of dynamic
 characteristics and processes. *Psychology and Aging*, *24*(4), 778–791.
 <https://doi.org/10.1037/a0017915>
+
+</div>
+
+<div id="ref-Raudenbush-2001" class="csl-entry">
+
+Raudenbush, S. W. (2001). Comparing personal trajectories and drawing
+causal inferences from longitudinal data. *Annual Review of Psychology*,
+*52*(1), 501–525. <https://doi.org/10.1146/annurev.psych.52.1.501>
 
 </div>
 
